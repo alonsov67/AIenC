@@ -40,6 +40,28 @@ make --version
 lldb --version
 ```
 
+### Entorno local observado (Alonso)
+
+Este proyecto tambien funciona en tu configuracion actual con:
+
+- Anaconda instalado en macOS
+- Terminal integrada de VS Code inicializada con `conda`
+- Entorno activo: `salud_ai`
+
+Verificaciones sugeridas:
+
+```bash
+conda info --envs
+echo $CONDA_DEFAULT_ENV
+which python
+which clang
+which gfortran
+```
+
+Nota:
+- La compilacion C/C++/Fortran del proyecto depende de `clang/clang++/gfortran` y `make`.
+- El entorno `conda` puede convivir con estas herramientas sin conflicto.
+
 ## 2) Clonar el proyecto desde GitHub
 
 ```bash
