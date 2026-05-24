@@ -1,0 +1,79 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Fortran",
+            "type": "shell",
+            "command": "make fortran",
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "Build C",
+            "type": "shell",
+            "command": "make c",
+            "group": "build",
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "label": "Build C++",
+            "type": "shell",
+            "command": "make cpp",
+            "group": "build",
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "label": "Build All",
+            "type": "shell",
+            "command": "make all",
+            "group": "build",
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "label": "Run Fortran",
+            "type": "shell",
+            "command": "make run-fortran",
+            "problemMatcher": []
+        },
+        {
+            "label": "Run C",
+            "type": "shell",
+            "command": "make run-c",
+            "problemMatcher": []
+        },
+        {
+            "label": "Run C++",
+            "type": "shell",
+            "command": "make run-cpp",
+            "problemMatcher": []
+        },
+        {
+            "label": "Build Current Source",
+            "type": "shell",
+            "command": "make build-src SRC=${relativeFile}",
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "label": "Build+Run Current Source",
+            "type": "shell",
+            "command": "make run-src SRC=${relativeFile}",
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "label": "Clean",
+            "type": "shell",
+            "command": "make clean",
+            "problemMatcher": []
+        }
+    ]
+}

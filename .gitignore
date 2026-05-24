@@ -1,0 +1,7 @@
+bin/
+obj/
+dep/
+myapp
+main.d
+src/main
+.DS_Store
